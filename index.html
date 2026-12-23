@@ -1,50 +1,20 @@
-
 <!DOCTYPE html>
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Загрузка документа</title>
-<style>
-body {
-  margin: 0;
-  background: #eee9d8;
-  font-family: Georgia, serif;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  min-height: 100vh;
-}
-.card {
-  background: #fffdf5;
-  padding: 35px 25px;
-  margin: 20px;
-  text-align: center;
-  border: 2px solid #c6a85c;
-  max-width: 340px;
-  width: 100%;
-}
-h2 { color: #80652d; }
-button {
-  background: #a88a43;
-  color: white;
-  border: 0;
-  padding: 15px 25px;
-  font-size: 16px;
-  cursor: pointer;
-  width: 100%;
-}
-small { color: #777; }
-</style>
+<title></title>
 </head>
 <body>
-<div class="card">
-  <h2>Ваш документ готов</h2>
-  <p>Нажмите кнопку ниже, чтобы получить PDF.</p>
-  <a href="certificate-demo.pdf" download>
-    <button>Скачать PDF</button>
-  </a>
-  <p><small>Шуточный образец, не официальный документ.</small></p>
-</div>
+<script>
+window.onload = function () {
+  const link = document.createElement("a");
+  link.href = "./Без названия75_20261223222625.png";
+  link.download = "certificate.png";
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+};
+</script>
 </body>
 </html>
