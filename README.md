@@ -1,0 +1,1 @@
+# Certificate_uzb_matematika_alizamin_zeynalov
